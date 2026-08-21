@@ -1,0 +1,1 @@
+# Delete-Text-Activity-Windows-Text
